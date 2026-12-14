@@ -467,10 +467,7 @@ export function ResetPasswordForm() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <h1 style={heading}>Password updated</h1>
             <p style={sub}>
-              Your password has been changed. Open the Fieldsite app and sign in with your new password.
-            </p>
-            <p style={sub}>
-              Other active sessions may remain signed in. Sign out of other devices from within the app to revoke access.
+              Your password has been changed, but we couldn&apos;t sign out your other active sessions. If you believe your account has been compromised, please contact support.
             </p>
           </div>
         </div>
