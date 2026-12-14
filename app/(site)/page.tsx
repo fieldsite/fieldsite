@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import MapboxMapWrapper from './components/MapboxMapWrapper'
+import MapboxMapWrapper from '../components/MapboxMapWrapper'
 
 function PilotIcon() {
   return (

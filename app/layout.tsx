@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import './globals.css'
-import Nav from './components/Nav'
 import ViewportHeight from './components/ViewportHeight'
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
@@ -23,13 +22,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body className="antialiased" style={{ margin: 0, padding: 0 }}>
-        <div style={{ position: 'sticky', top: 0, zIndex: 50 }}>
-          <Nav />
-        </div>
         <ViewportHeight />
-        <div id="page-content">
-          {children}
-        </div>
+        {children}
       </body>
     </html>
   )
